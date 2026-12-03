@@ -1,0 +1,10 @@
+test_special_character_is_data (test_security_lab.LoginTests.test_special_character_is_data) ... ok
+test_table_preserved (test_security_lab.LoginTests.test_table_preserved) ... ok
+test_unknown_user (test_security_lab.LoginTests.test_unknown_user) ... ok
+test_valid (test_security_lab.LoginTests.test_valid) ... ok
+test_wrong_password (test_security_lab.LoginTests.test_wrong_password) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.838s
+
+OK
