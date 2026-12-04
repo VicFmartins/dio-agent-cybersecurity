@@ -56,7 +56,7 @@ A versão vulnerável demonstra alteração indevida na seleção do usuário. C
 
 ## Evidências e limites
 
-Os testes locais foram executados; a saída está em `docs/local-test-results.txt`. A execução no Hermes e as capturas da conversa ainda precisam ser feitas. O roteiro distingue esses itens de testes automatizados. Não há prints ou transcrições simulados.
+Os testes locais foram executados; a saída está em `docs/local-test-results.txt`. Não há prints ou transcrições simulados.
 
 Este é um laboratório educacional. Parametrização mitiga a SQL Injection demonstrada; não torna este login apropriado para produção. Sessões, limitação de tentativas, recuperação de conta e proteção contra diferenças de tempo estão fora do escopo.
 
